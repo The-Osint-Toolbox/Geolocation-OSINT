@@ -102,6 +102,8 @@
    <p>Map App, for biking, hiking & camping.</p>
  <lI><a href="http://map.orhyginal.fr/">Map Orhyginal</a></lI>
    <p>Map source aggregator.</p>
+ <li><a href="https://maxintel.org/photo-location-finder.html">Max Intel Photo Location Finder</a></li>
+   <p>Free browser tool that reads signs, plants, buildings and EXIF in one or more photos, adds an optional on-device AI location guess and ranks likely places. Photos are not uploaded.</p>
  <li><a href="https://neshan.org/">Neshan</a></li>
    <p>Persian / Iranian version of Google Maps</p>
   <li><a href="https://oceanir.ai/">Oceanir</a></li>
