@@ -78,6 +78,8 @@
   <p>GPX editor allows users to create or edit GPX files.</p>  
  <li><a href="https://gridreferencefinder.com/">Grid Reference Finder UK</a></li>
    <p>UK National Grid Map Reference Conversion for any location by simply right-clicking on the map. Postcode finder and bulk conversion tools.</p>
+ <li><a href="https://historicaerialview.com/">Historic Aerial View</a></li>
+   <p>Free viewer that compares historic aerial photos and old satellite imagery by year, 1924-2026.</p>
  <li><a href="https://www.huntintel.io/">Huntintel</a></li>
    <p>Find social media posts surrounding a location.</p>
  <li><a href="https://instantstreetview.com/">Instant Streetview</a></li>
