@@ -65,7 +65,7 @@
  <li><a href="https://www.geonames.org/">GeoNames</a></li>
   <p>The GeoNames geographical database covers all countries and contains over eleven million placenames.</p>
  <li><a href="https://geospy.ai/">Geospy</a></li>
-  <p>Geospy will try to locate where an image was taken using AI</p>
+  <p>GeoSpy uses AI to locate where an image was taken; now limited to enterprise and government licensing, with no public access.</p>
  <li><a href="https://www.mapdevelopers.com/">Google Map Developers</a></li>
   <p>Map Developers provides prebuilt google maps functionality, along with custom built implementations made to your specifications.</p>
  <li><a href="https://google.com/maps">Google Maps</a></li>
