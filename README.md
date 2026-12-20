@@ -34,6 +34,8 @@
   <p>How to calculate the size of objects in open source material.</p>
  <li><a href="https://github.com/bellingcat/ShadowFinder">Bellingcat</a></li>
   <p>ShadowFinder Find possible locations of shadows around the world.</p>
+ <li><a href="https://kluter.github.io/ShadowFinder-Web/">ShadowFinder Web</a></li>
+  <p>Browser port of Bellingcat's ShadowFinder above, no Colab needed. Measure an object and its shadow in a photo, enter the date and time, and see where in the world it could have been taken. No uploads.</p>
  <li><a href="https://grid.bellingcat.com/">Bellingcat</a></li>
   <p>Search Grid Generator. Use the map to select an area of interest.</p>
  <li><a href="https://bing.com/maps">Bing Maps</a></li>
@@ -144,6 +146,8 @@
    <p>Shadowmap helps you to visualize and analyze sunlight, shadows and solar potential.</p>
  <li><a href="shademap.app">ShadeMap</a></li> 
    <p>Year round map of sun and shade.</p>
+ <li><a href="https://kluter.github.io/SiliconAperture/">SiliconAperture</a></li>
+   <p>Measure an object's size or its distance from a single photo. A known size gives a ring of possible camera positions on the map. No uploads.</p>
  <li><a href="https://skydb.net/">Skydb</a></li>
    <p>SKYDB is the world's database about tall buildings.</p>
  <li><a href="https://skyscraperpage.com/">Sky Scraper Page</a></li>
